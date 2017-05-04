@@ -208,4 +208,4 @@
 | test | SHUTOFF | net04=10.50.4.254, 10.50.9.3
 | windows-server | SHUTOFF | net04=10.50.4.131, 10.50.9.4
 
-`cmd: nova list | awk '{print ,,,,,2,3}'`
+`cmd: nova list | awk '{print $3,$4,$5,$6,$7,$12,$13}'`
