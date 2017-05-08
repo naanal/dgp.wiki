@@ -1,4 +1,4 @@
-1. Server Details:
+##Server Details:
 
 ***
 
@@ -12,7 +12,7 @@
 
 ***
 
-SAN Details:
+##SAN Details:
                                        
 1.-----10.50.8.101---manage---  !manage
                                             
