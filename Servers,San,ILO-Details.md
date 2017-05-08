@@ -1,4 +1,4 @@
-Server Details:
+1. Server Details:
 
 ***
 
