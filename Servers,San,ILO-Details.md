@@ -26,6 +26,8 @@
 1.node-1-----172.30.64.2--------naanal------p@ssw0rd
 
 2.node-2-----172.30.64.214------naanal------p@ssw0rd
+                          ------Administrator----BGGWQ6G2
+
 
 3.node-3-----172.30.64.3--------naanal------p@ssw0rd
 
